@@ -2,7 +2,7 @@
 
 Simulados de certificação grátis, com questões comentadas, domínios com peso e plano de estudo: https://strechtsimulados.com.br/
 
-Este repositório publica o site. São 88 certificações, com 88 guias de preparação em PDF e baralhos do Anki grátis (https://strechtsimulados.com.br/materiais-gratis/). Quem mantém e como conferimos: https://strechtsimulados.com.br/sobre/
+Este repositório publica o site. São 85 certificações, com 85 guias de preparação em PDF e baralhos do Anki grátis (https://strechtsimulados.com.br/materiais-gratis/). Quem mantém e como conferimos: https://strechtsimulados.com.br/sobre/
 
 ## Simulados
 
@@ -68,9 +68,6 @@ Este repositório publica o site. São 88 certificações, com 88 guias de prepa
 - [Simulado ISO 9001 Foundation](https://strechtsimulados.com.br/simulado-iso-9001-foundation/)
 - [Simulado ISTQB CT-GenAI](https://strechtsimulados.com.br/simulado-istqb-ct-genai/)
 - [Simulado ISTQB CTFL](https://strechtsimulados.com.br/simulado-istqb-ctfl/)
-- [Simulado ITIL 4 Foundation](https://strechtsimulados.com.br/simulado-itil-4-foundation/)
-- [Simulado ITIL 5 Foundation](https://strechtsimulados.com.br/simulado-itil-5-foundation/)
-- [Simulado ITIL AI Governance](https://strechtsimulados.com.br/simulado-itil-ai-governance/)
 - [Simulado Linux Foundation SAIA Secure AI](https://strechtsimulados.com.br/simulado-linux-foundation-saia-secure-ai/)
 - [Simulado LPIC-1 101](https://strechtsimulados.com.br/simulado-lpic-1-101/)
 - [Simulado LPIC-1 102](https://strechtsimulados.com.br/simulado-lpic-1-102/)
