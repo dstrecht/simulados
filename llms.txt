@@ -1,0 +1,32 @@
+# Strecht Simulados
+
+> Simulados grátis de certificação com questões inéditas e comentadas, em português do Brasil: AWS, Microsoft, Google Cloud, ANBIMA, PMP, Scrum, segurança, IA e outras.
+
+Cada página de simulado traz questões com a explicação de cada alternativa, os domínios da prova com o peso de cada um e um plano de estudo. Material independente de preparação, sem afiliação ou endosso das certificadoras citadas.
+
+## Certificações
+
+- [Todas as certificações](https://strechtsimulados.com.br/certificacoes/): lista completa com filtros por área e nível
+
+## Categorias
+
+- [Simulados AWS](https://strechtsimulados.com.br/aws/)
+- [Simulados Dados](https://strechtsimulados.com.br/dados/)
+- [Simulados Gerenciamento de Projetos](https://strechtsimulados.com.br/projetos/)
+- [Simulados Gestão da Qualidade](https://strechtsimulados.com.br/qualidade/)
+- [Simulados Gestão de TI e Testes de Software](https://strechtsimulados.com.br/gestao-ti/)
+- [Simulados GitHub e DevOps](https://strechtsimulados.com.br/github-devops/)
+- [Simulados Google Cloud](https://strechtsimulados.com.br/google-cloud/)
+- [Simulados Governança de TI](https://strechtsimulados.com.br/governanca-ti/)
+- [Simulados Inteligência Artificial](https://strechtsimulados.com.br/inteligencia-artificial/)
+- [Simulados Linux](https://strechtsimulados.com.br/linux/)
+- [Simulados Mercado Financeiro e Seguros](https://strechtsimulados.com.br/mercado-financeiro/)
+- [Simulados Microsoft Azure, 365 e IA](https://strechtsimulados.com.br/microsoft/)
+- [Simulados Redes](https://strechtsimulados.com.br/redes/)
+- [Simulados Segurança da Informação](https://strechtsimulados.com.br/seguranca/)
+
+## Sobre
+
+- [Guias de estudo](https://strechtsimulados.com.br/guia/)
+- [Sobre e como revisamos](https://strechtsimulados.com.br/sobre/)
+- [Marcas citadas e titulares](https://strechtsimulados.com.br/marcas/)
