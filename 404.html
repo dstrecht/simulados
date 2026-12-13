@@ -57,6 +57,7 @@ details.fq summary:after{content:"+";font-weight:800;color:var(--pri);font-size:
 .res{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border-radius:16px;box-shadow:0 24px 60px rgba(15,23,42,.35);z-index:20;max-height:70vh;overflow-y:auto}
 .res a{display:flex;gap:12px;align-items:center;padding:10px 14px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--bd)}.res a:hover,.res a.on{background:#f5f3ff}
 .res img{width:64px;height:36px;object-fit:cover;border-radius:6px;flex:none;background:#1e1b4b}.res b{display:block;font-size:.95rem}.res small{color:var(--mut)}.res p{margin:0;padding:14px;color:var(--mut)}
+.res .rt{padding:10px 14px 6px;font-size:.75rem;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;border-bottom:1px solid var(--bd);background:var(--soft)}.res .pf small{display:block;margin-top:2px;line-height:1.4}.res mark{background:#ede9fe;color:var(--pri);border-radius:3px;padding:0 2px}
 @media(max-width:640px){.navcta{display:none}.busca{margin:0 0 0 12px}.top .res{position:fixed;left:12px;right:12px;top:66px}}.card[hidden]{display:none}
 .filtros{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.chip{font:inherit;font-size:.9rem;font-weight:600;border:1.5px solid var(--bd);background:#fff;color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
 .chip:hover{border-color:var(--pri)}.chip.on{background:var(--pri);border-color:var(--pri);color:#fff}.flab{font-size:.8rem;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.06em;margin-top:18px}
@@ -84,16 +85,27 @@ details.fq summary:after{content:"+";font-weight:800;color:var(--pri);font-size:
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage"}</script></head>
 <body><header class="top"><div class="wrap nav"><a class="logo" href="https://strechtsimulados.com.br/"><img src="https://strechtsimulados.com.br/img/logo.png" alt="" width="32" height="32">Strecht <b>Simulados</b></a><div class="busca" role="search"><input type="search" aria-label="Buscar certificação" placeholder="Buscar certificação: AZ-900, CPA, PMP..." autocomplete="off"><div class="res" hidden></div></div>
 <a class="navcta" href="https://strechtsimulados.com.br/">Simulado grátis</a></div></header>
-<main class="wrap"><h1>Página não encontrada</h1><p>O endereço pode ter mudado. <a href="https://strechtsimulados.com.br/certificacoes/">Veja todos os simulados</a> ou use a busca acima.</p></main><script>(function(){var B='https://strechtsimulados.com.br/',idx=null,inps=document.querySelectorAll('.busca input');
+<main class="wrap"><h1>Página não encontrada</h1><p>O endereço pode ter mudado. <a href="https://strechtsimulados.com.br/certificacoes/">Veja todos os simulados</a> ou use a busca acima.</p></main><script>(function(){var B='https://strechtsimulados.com.br/',idx=null,pf=null,pfst=0,prontos=[],inps=document.querySelectorAll('.busca input');
 function nz(s){return(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
 function es(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function carregar(cb){if(idx)return cb();fetch(B+'busca.json').then(function(r){return r.json()}).then(function(d){idx=d;d.forEach(function(x){x.k=nz([x.t,x.s,x.a,x.n,x.d].join(' '))});cb()})}
+function carregar(cb){if(idx)return cb();fetch(B+'busca.json').then(function(r){return r.json()}).then(function(d){idx=d;d.forEach(function(x){x.k=nz([x.t,x.s,x.a,x.n,x.d].join(' '))});cb()},function(){cb()})}
+function pfCarregar(){if(pfst)return;pfst=1;try{new Function('u','return import(u)')(B+'pagefind/pagefind.js').then(function(m){pf=m;return m.options({excerptLength:16})}).then(function(){return pf.init()})
+.then(function(){pfst=2;prontos.forEach(function(f){f()})},function(){pfst=3})}catch(e){pfst=3}}
 function termos(q){return nz(q).replace(/simulados?/g,' ').split(/\s+/).filter(Boolean)}
 function achar(q){var ts=termos(q);return idx.filter(function(x){return ts.every(function(t){return x.k.indexOf(t)>=0})}).sort(function(a,b){return b.al-a.al})}
-inps.forEach(function(inp){var box=inp.parentNode.querySelector('.res'),sel=-1;
-inp.addEventListener('focus',function(){carregar(function(){})});
-inp.addEventListener('input',function(){if(window.filtrar&&inp.closest('.grande'))filtrar();carregar(function(){var q=inp.value.trim();if(!q){box.hidden=true;return}
-var r=achar(q).slice(0,8);sel=-1;box.innerHTML=r.length?r.map(function(x){return'<a href="'+B+x.u+'"><img src="'+es(x.i||B+'img/logo.png')+'" alt=""><span><b>Simulado '+es(x.t)+'</b><small>'+es(x.a)+' · '+es(x.n)+' · '+x.q+' questões</small></span></a>'}).join(''):'<p>Nenhuma certificação encontrada. Tente a sigla, como AZ-900 ou CPA.</p>';box.hidden=false})});
+var NADA='<p>Nenhuma certificação encontrada. Tente a sigla, como AZ-900 ou CPA.</p>';
+inps.forEach(function(inp){var box=inp.parentNode.querySelector('.res'),sel=-1,vez=0;
+function pinta(h){sel=-1;box.innerHTML=h;box.hidden=false}
+function mostrar(){var q=inp.value.trim(),v=++vez;if(!q){box.hidden=true;return}
+var r=idx?achar(q).slice(0,8):[],h=r.map(function(x){return'<a href="'+B+x.u+'"><img src="'+es(x.i||B+'img/logo.png')+'" alt=""><span><b>Simulado '+es(x.t)+'</b><small>'+es(x.a)+' · '+es(x.n)+' · '+x.q+' questões</small></span></a>'}).join('');
+if(pfst!==2)return pinta(h||NADA);pinta(h||'<p>Buscando nas páginas…</p>');
+pf.debouncedSearch(q,{},200).then(function(s){return s&&v===vez?Promise.all(s.results.slice(0,12).map(function(x){return x.data()})):null}).then(function(ds){if(!ds||v!==vez)return;
+var ja={};r.forEach(function(x){ja[B+x.u]=1});var p=ds.map(function(d){return{h:B+String(d.url||'').replace(/^\//,''),t:(d.meta&&d.meta.title)||'',e:d.excerpt||''}}).filter(function(d){if(ja[d.h])return false;ja[d.h]=1;return true}).slice(0,5);
+pinta(h+(p.length?'<div class="rt">Nas páginas do site</div>'+p.map(function(d){return'<a class="pf" href="'+es(d.h)+'"><span><b>'+es(d.t)+'</b><small>'+d.e+'</small></span></a>'}).join(''):'')||NADA)})
+.catch(function(){if(v===vez)pinta(h||NADA)})}
+prontos.push(function(){if(document.activeElement===inp&&inp.value.trim())carregar(mostrar)});
+inp.addEventListener('focus',function(){carregar(function(){});pfCarregar()});
+inp.addEventListener('input',function(){if(window.filtrar&&inp.closest('.grande'))filtrar();pfCarregar();carregar(mostrar)});
 inp.addEventListener('keydown',function(e){var a=box.querySelectorAll('a');if(e.key==='ArrowDown')sel=Math.min(sel+1,a.length-1);else if(e.key==='ArrowUp')sel=Math.max(sel-1,0);
 else if(e.key==='Enter'){if(a.length){location.href=a[Math.max(sel,0)].href}e.preventDefault();return}else if(e.key==='Escape'){box.hidden=true;inp.blur();return}else return;
 a.forEach(function(x,i){x.classList.toggle('on',i===sel)});e.preventDefault()});
