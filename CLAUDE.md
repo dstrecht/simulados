@@ -19,9 +19,15 @@ páginas a partir dos bancos de questões e faz `git add -A`, commit "site: N p�
 
 `index.html`, uma pasta por página (`simulado-<codigo>/index.html`, `<a>-vs-<b>/`, categorias como `aws/`, `microsoft/`,
 `seguranca/`), `materiais/` e `materiais-gratis/`, `img/`, `dados/`, `busca.json`, `.lastmod.json`, `.materiais.json`.
-Sem build, sem dependências, sem testes; a validação de links e páginas fica no gerador.
+Sem build e sem dependências; a validação completa (SEO, H1, materiais) fica no gerador.
 
 ## Cuidados
 
 - Público: nada privado, nenhum token ou dado de aluno aqui.
 - Mudar `CNAME` derruba o domínio próprio.
+
+## Verificação
+
+`python -m unittest discover -s tests -v` (só biblioteca padrão, offline, ~1 s): links internos `href`/`src`, sitemap,
+JSON (`busca.json`, `.lastmod.json`, `.materiais.json`, `.publicado.json`), JSON-LD e `CNAME`. Falhou → corrigir no
+gerador e regerar, não no HTML. `tests/` também é servido pelo Pages (público): nada privado ali.
