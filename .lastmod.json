@@ -80,7 +80,7 @@
  "simulado-pmp/": "2026-12-17",
  "simulado-cfp/": "2026-12-17",
  "simulado-psm-i/": "2026-12-17",
- "simulado-psm-ii/": "2026-12-17",
+ "simulado-psm-ii/": "2026-12-18",
  "simulado-pspo-i/": "2026-12-17",
  "simulado-corretor-de-seguros-susep/": "2026-12-17",
  "mercado-financeiro/": "2026-12-17",
@@ -97,9 +97,9 @@
  "linux/": "2026-12-15",
  "microsoft/": "2026-12-17",
  "projetos/": "2026-12-17",
- "": "2026-12-17",
+ "": "2026-12-18",
  "certificacoes/": "2026-12-17",
- "sobre/": "2026-12-17",
+ "sobre/": "2026-12-18",
  "az-900-vs-ai-900/": "2026-12-10",
  "cpa-vs-c-pro-r/": "2026-12-10",
  "clf-c02-vs-aif-c01/": "2026-12-10",
@@ -117,5 +117,6 @@
  "guia/exame-de-suficiencia-cfc/": "2026-12-14",
  "guia/prova-pspo-i/": "2026-12-10",
  "guia/exame-cobit-7-foundation/": "2026-12-15",
- "marcas/": "2026-12-10"
+ "marcas/": "2026-12-10",
+ "estudos/onde-candidatos-mais-erram-anbima-susep/": "2026-12-18"
 }

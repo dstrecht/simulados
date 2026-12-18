@@ -25,6 +25,10 @@ Cada página de simulado traz questões com a explicação de cada alternativa, 
 - [Simulados Redes](https://strechtsimulados.com.br/redes/)
 - [Simulados Segurança da Informação](https://strechtsimulados.com.br/seguranca/)
 
+## Estudos
+
+- [Estudo: onde os candidatos mais erram na CPA, C-Pro e SUSEP](https://strechtsimulados.com.br/estudos/onde-candidatos-mais-erram-anbima-susep/): acerto por domínio nas respostas dos alunos aos simulados completos, com metodologia e dados em CSV
+
 ## Sobre
 
 - [Guias de estudo](https://strechtsimulados.com.br/guia/)
