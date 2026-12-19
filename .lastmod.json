@@ -16,7 +16,7 @@
  "simulado-sap-c03/": "2026-12-17",
  "simulado-pqo-b3/": "2026-12-17",
  "simulado-exame-de-suficiencia-cfc/": "2026-12-17",
- "simulado-cobit-7-foundation/": "2026-12-17",
+ "simulado-cobit-7-foundation/": "2026-12-19",
  "simulado-ccna/": "2026-12-17",
  "simulado-cisco-ot-security-practitioner/": "2026-12-17",
  "simulado-comptia-cysa/": "2026-12-17",
@@ -93,7 +93,7 @@
  "github-devops/": "2026-12-15",
  "google-cloud/": "2026-12-09",
  "qualidade/": "2026-12-13",
- "gestao-ti/": "2026-12-10",
+ "gestao-ti/": "2026-12-19",
  "linux/": "2026-12-15",
  "microsoft/": "2026-12-18",
  "projetos/": "2026-12-19",
@@ -116,7 +116,8 @@
  "guia/prova-ccna/": "2026-12-14",
  "guia/exame-de-suficiencia-cfc/": "2026-12-14",
  "guia/prova-pspo-i/": "2026-12-10",
- "guia/exame-cobit-7-foundation/": "2026-12-15",
+ "guia/exame-cobit-7-foundation/": "2026-12-19",
  "marcas/": "2026-12-10",
- "estudos/onde-candidatos-mais-erram-anbima-susep/": "2026-12-18"
+ "estudos/onde-candidatos-mais-erram-anbima-susep/": "2026-12-18",
+ "cobit-2019-vs-cobit-7/": "2026-12-19"
 }
