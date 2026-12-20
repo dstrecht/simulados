@@ -22,6 +22,7 @@ Cada página de simulado traz questões com a explicação de cada alternativa, 
 - [Simulados Linux](https://strechtsimulados.com.br/linux/)
 - [Simulados Mercado Financeiro e Seguros](https://strechtsimulados.com.br/mercado-financeiro/)
 - [Simulados Microsoft Azure, 365 e IA](https://strechtsimulados.com.br/microsoft/)
+- [Simulados Outras certificações](https://strechtsimulados.com.br/outros/)
 - [Simulados Redes](https://strechtsimulados.com.br/redes/)
 - [Simulados Segurança da Informação](https://strechtsimulados.com.br/seguranca/)
 
