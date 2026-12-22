@@ -2,12 +2,15 @@
 
 Simulados de certificação grátis, com questões comentadas, domínios com peso e plano de estudo: https://strechtsimulados.com.br/
 
-Este repositório publica o site. São 86 certificações, com 86 guias de preparação em PDF e baralhos do Anki grátis (https://strechtsimulados.com.br/materiais-gratis/). Quem mantém e como conferimos: https://strechtsimulados.com.br/sobre/
+Este repositório publica o site. São 89 certificações, com 87 guias de preparação em PDF e baralhos do Anki grátis (https://strechtsimulados.com.br/materiais-gratis/). Quem mantém e como conferimos: https://strechtsimulados.com.br/sobre/
 
 ## Simulados
 
+- [Simulado AB-400](https://strechtsimulados.com.br/simulado-ab-400/)
 - [Simulado Agentic AI Business Solutions Architect AB-100](https://strechtsimulados.com.br/simulado-ab-100/)
 - [Simulado Agentic DevOps Engineer AZ-401](https://strechtsimulados.com.br/simulado-az-401/)
+- [Simulado AI-300](https://strechtsimulados.com.br/simulado-ai-300/)
+- [Simulado AI-500](https://strechtsimulados.com.br/simulado-ai-500/)
 - [Simulado ANCORD](https://strechtsimulados.com.br/simulado-ancord/)
 - [Simulado AWS AI Business Strategist AIB-C01](https://strechtsimulados.com.br/simulado-aib-c01/)
 - [Simulado AWS AI Practitioner AIF-C01](https://strechtsimulados.com.br/simulado-aif-c01/)
