@@ -30,6 +30,34 @@ Cada página de simulado traz questões com a explicação de cada alternativa, 
 
 - [Estudo: onde os candidatos mais erram na CPA, C-Pro e SUSEP](https://strechtsimulados.com.br/estudos/onde-candidatos-mais-erram-anbima-susep/): acerto por domínio nas respostas dos alunos aos simulados completos, com metodologia e dados em CSV
 
+## Provas brasileiras
+
+- [Simulado C-PRO I ANBIMA®](https://strechtsimulados.com.br/simulado-c-pro-i-anbima/)
+- [Simulado C-PRO R ANBIMA®](https://strechtsimulados.com.br/simulado-c-pro-r-anbima/)
+- [Simulado CPA ANBIMA®](https://strechtsimulados.com.br/simulado-cpa-anbima/)
+- [Simulado ANCORD](https://strechtsimulados.com.br/simulado-ancord/)
+- [Simulado PQO B3](https://strechtsimulados.com.br/simulado-pqo-b3/)
+- [Simulado Exame de Suficiência CFC](https://strechtsimulados.com.br/simulado-exame-de-suficiencia-cfc/)
+- [Simulado FBB-100](https://strechtsimulados.com.br/simulado-fbb-100/)
+- [Simulado CFP®](https://strechtsimulados.com.br/simulado-cfp/)
+- [Simulado Corretor de Seguros SUSEP](https://strechtsimulados.com.br/simulado-corretor-de-seguros-susep/)
+- [Simulado OAB 1ª Fase (Exame de Ordem)](https://strechtsimulados.com.br/simulado-exame-de-ordem/)
+
+## Guias das provas
+
+- [Como estudar para a CPA ANBIMA em 4 semanas: plano semanal](https://strechtsimulados.com.br/guia/como-passar-na-cpa-anbima-em-4-semanas/)
+- [Como se preparar para o AZ-900: plano e fontes grátis](https://strechtsimulados.com.br/guia/como-se-preparar-para-o-az-900/)
+- [Prova SUSEP 2026 (ENS e FGV): valor, nota de corte e formato](https://strechtsimulados.com.br/guia/prova-susep/)
+- [Prova CCNA® 2026: formato, duração, domínios e como estudar](https://strechtsimulados.com.br/guia/prova-ccna/)
+- [Exame de Suficiência CFC 2027 (FGV): datas e como estudar](https://strechtsimulados.com.br/guia/exame-de-suficiencia-cfc/)
+- [Prova PSPO™ I 2026: questões, domínios e como estudar](https://strechtsimulados.com.br/guia/prova-pspo-i/)
+- [Exame COBIT® 7 2026 (ISACA): valor, nota e certificado](https://strechtsimulados.com.br/guia/exame-cobit-7-foundation/)
+- [Prova ANCORD 2026 (FGV): valor, nota de corte e formato](https://strechtsimulados.com.br/guia/prova-ancord/)
+- [Prova PMP® 2026 (PMI): valor, questões e como estudar](https://strechtsimulados.com.br/guia/prova-pmp/)
+- [Prova CAPM® 2026 (PMI): valor, questões e como estudar](https://strechtsimulados.com.br/guia/prova-capm/)
+- [Prova Security+® 2026 (SY0-701): valor, nota e como estudar](https://strechtsimulados.com.br/guia/prova-security-plus/)
+- [Prova C-Pro I 2026 (ANBIMA): valor, nota e como estudar](https://strechtsimulados.com.br/guia/prova-c-pro-i/)
+
 ## Sobre
 
 - [Guias de estudo](https://strechtsimulados.com.br/guia/)
