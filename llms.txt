@@ -45,8 +45,8 @@ Cada página de simulado traz questões com a explicação de cada alternativa, 
 
 ## Guias das provas
 
-- [Como estudar para a CPA ANBIMA em 4 semanas: plano semanal](https://strechtsimulados.com.br/guia/como-passar-na-cpa-anbima-em-4-semanas/)
-- [Como se preparar para o AZ-900: plano e fontes grátis](https://strechtsimulados.com.br/guia/como-se-preparar-para-o-az-900/)
+- [Prova CPA ANBIMA: valor, nota de corte e plano de 4 semanas](https://strechtsimulados.com.br/guia/como-passar-na-cpa-anbima-em-4-semanas/)
+- [Prova AZ-900: valor, nota, onde agendar e como estudar](https://strechtsimulados.com.br/guia/como-se-preparar-para-o-az-900/)
 - [Prova SUSEP 2026 (ENS e FGV): valor, nota de corte e formato](https://strechtsimulados.com.br/guia/prova-susep/)
 - [Prova CCNA® 2026: formato, duração, domínios e como estudar](https://strechtsimulados.com.br/guia/prova-ccna/)
 - [Exame de Suficiência CFC 2027 (FGV): datas e como estudar](https://strechtsimulados.com.br/guia/exame-de-suficiencia-cfc/)
@@ -57,6 +57,10 @@ Cada página de simulado traz questões com a explicação de cada alternativa, 
 - [Prova CAPM® 2026 (PMI): valor, questões e como estudar](https://strechtsimulados.com.br/guia/prova-capm/)
 - [Prova Security+® 2026 (SY0-701): valor, nota e como estudar](https://strechtsimulados.com.br/guia/prova-security-plus/)
 - [Prova C-Pro I 2026 (ANBIMA): valor, nota e como estudar](https://strechtsimulados.com.br/guia/prova-c-pro-i/)
+- [Prova SC-900 2026 (Microsoft): valor, nota e como estudar](https://strechtsimulados.com.br/guia/prova-sc-900/)
+- [Prova DP-900 2026 (Microsoft): valor, nota e como estudar](https://strechtsimulados.com.br/guia/prova-dp-900/)
+- [Prova PMI-ACP® 2026 (PMI): valor, questões e como estudar](https://strechtsimulados.com.br/guia/prova-pmi-acp/)
+- [Prova AWS Cloud Practitioner 2026 (CLF-C02): valor e nota](https://strechtsimulados.com.br/guia/prova-aws-cloud-practitioner/)
 - [CPA-10, CPA-20 e CEA: perdeu o prazo da ANBIMA?](https://strechtsimulados.com.br/guia/transicao-anbima-cpa-10-cpa-20-cea/)
 - [Corretor de seguros: o que muda na habilitação da SUSEP](https://strechtsimulados.com.br/guia/susep-novas-regras-habilitacao-corretor/)
 
