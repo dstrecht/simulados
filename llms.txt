@@ -57,6 +57,8 @@ Cada página de simulado traz questões com a explicação de cada alternativa, 
 - [Prova CAPM® 2026 (PMI): valor, questões e como estudar](https://strechtsimulados.com.br/guia/prova-capm/)
 - [Prova Security+® 2026 (SY0-701): valor, nota e como estudar](https://strechtsimulados.com.br/guia/prova-security-plus/)
 - [Prova C-Pro I 2026 (ANBIMA): valor, nota e como estudar](https://strechtsimulados.com.br/guia/prova-c-pro-i/)
+- [CPA-10, CPA-20 e CEA: perdeu o prazo da ANBIMA?](https://strechtsimulados.com.br/guia/transicao-anbima-cpa-10-cpa-20-cea/)
+- [Corretor de seguros: o que muda na habilitação da SUSEP](https://strechtsimulados.com.br/guia/susep-novas-regras-habilitacao-corretor/)
 
 ## Sobre
 
