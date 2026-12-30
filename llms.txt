@@ -61,6 +61,12 @@ Cada página de simulado traz questões com a explicação de cada alternativa, 
 - [Prova DP-900 2026 (Microsoft): valor, nota e como estudar](https://strechtsimulados.com.br/guia/prova-dp-900/)
 - [Prova PMI-ACP® 2026 (PMI): valor, questões e como estudar](https://strechtsimulados.com.br/guia/prova-pmi-acp/)
 - [Prova AWS Cloud Practitioner 2026 (CLF-C02): valor e nota](https://strechtsimulados.com.br/guia/prova-aws-cloud-practitioner/)
+- [Certificação DP-600 2026 (Fabric): valor e como estudar](https://strechtsimulados.com.br/guia/certificacao-dp-600/)
+- [Certificação AI-103 2026 (Azure): valor, nota e como estudar](https://strechtsimulados.com.br/guia/certificacao-ai-103/)
+- [Certificação AI-901 2026 (ex-AI-900): valor e como estudar](https://strechtsimulados.com.br/guia/certificacao-ai-901/)
+- [Certificação AZ-401 2026 e o fim da AZ-400: o que muda](https://strechtsimulados.com.br/guia/certificacao-az-401/)
+- [Certificação Databricks Data Engineer 2026 (valor e prova)](https://strechtsimulados.com.br/guia/certificacao-databricks-data-engineer-associate/)
+- [Certificação GitHub Foundations 2026 (GH-900): valor e nota](https://strechtsimulados.com.br/guia/certificacao-github-foundations/)
 - [CPA-10, CPA-20 e CEA: perdeu o prazo da ANBIMA?](https://strechtsimulados.com.br/guia/transicao-anbima-cpa-10-cpa-20-cea/)
 - [Corretor de seguros: o que muda na habilitação da SUSEP](https://strechtsimulados.com.br/guia/susep-novas-regras-habilitacao-corretor/)
 
